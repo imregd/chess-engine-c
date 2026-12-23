@@ -20,6 +20,10 @@ typedef struct
 } Board;
 
 
+void InitBoard(Board *b);
+
+void PrintBoard(Board *b);
+
 // we are going to use 0X88
 // basically double our array size but anything on the 0X88 is invalid
 // so we go up to 0x77 (hex) and do a check like (sq & 0x88), where 0 is false so its on the board and anything else = off the board
