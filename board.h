@@ -1,3 +1,6 @@
+#define CHESSBOARD_LENGTH 128
+#define CHESSBOARD_ARRAY {ROOK, KNIGHT, BISHOP, QUEEN, KING, BISHOP, KNIGHT, ROOK}
+
 enum
 {
     EMPTY,
@@ -6,13 +9,15 @@ enum
     BISHOP,
     ROOK,
     QUEEN,
-    KING
+    KING,
+    
 };
+
 
 
 typedef struct
 {
-    int ChessBoard[128]; 
+    int ChessBoard[CHESSBOARD_LENGTH]; 
     int Turn; // white = 1, black = -1
     int CastlingRights; // 1111 
     int Passant;
@@ -22,7 +27,7 @@ typedef struct
 
 void InitBoard(Board *b);
 
-void PrintBoard(Board *b);
+void PrintBoard(const Board *b);
 
 // we are going to use 0X88
 // basically double our array size but anything on the 0X88 is invalid
