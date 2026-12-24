@@ -1,17 +1,19 @@
 #define CHESSBOARD_LENGTH 128
-#define CHESSBOARD_ARRAY {ROOK, KNIGHT, BISHOP, QUEEN, KING, BISHOP, KNIGHT, ROOK}
 
-enum
-{
-    EMPTY,
-    PAWN,
-    KNIGHT,
-    BISHOP,
-    ROOK,
-    QUEEN,
-    KING,
-    
-};
+
+#ifndef BOARD_H
+#define BOARD_H
+    enum
+    {
+        EMPTY,
+        PAWN,
+        KNIGHT,
+        BISHOP,
+        ROOK,
+        QUEEN,
+        KING,
+    };
+
 
 
 
@@ -34,4 +36,4 @@ void PrintBoard(const Board *b);
 // so we go up to 0x77 (hex) and do a check like (sq & 0x88), where 0 is false so its on the board and anything else = off the board
 // in the actual list in terms of int we are doing like 8 gaps of valid and invalid values, so we will be using bits to read the board pretty much
 
-
+#endif
