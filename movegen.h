@@ -21,6 +21,15 @@
 
 // or we start from the king and keep going out to see if we are in check?
 
+enum
+{
+    OFF_BOARD,
+    OWN_PIECE,
+    EMPTY_SQUARE,
+    ENEMY_PIECE,
+    ERROR = -1
+};
 
+int *KnightGen(Board *board, int sq, int colour);
 
-int *knightGen(Board *board, int sq, int colour);
+int *BishopGen(Board *board, int sq, int colour);

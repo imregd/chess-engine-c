@@ -24,7 +24,7 @@ int main()
 
     printf("gonna move white knight rq\n");
 
-    int *moves = knightGen(&board, 113, -1);
+    int *moves = KnightGen(&board, 113, -1);
     board.ChessBoard[113] = 0;
     board.ChessBoard[moves[0]] = 2;
 
@@ -38,4 +38,36 @@ int main()
 
     }
 
+
+    printf("BISHOP GEN CHECKKKKKK");
+
+    int *Bmoves = BishopGen(&board, 2, 1);
+
+    printf("ye");
+    
+    for(int i = 0; i < 13; i++)
+    {
+
+         printf("moves: %d\n", Bmoves[i]);
+
+    }
+
+    printf("ye2");
+
+    board.ChessBoard[52] = BISHOP;
+
+    PrintBoard(&board);
+
+    int *BmovesAgain = BishopGen(&board, 52, 1);
+printf("ye3");
+
+    for(int i = 0; i < 13; i++)
+    {
+
+         printf("moves: %d\n", BmovesAgain[i]);
+
+    }
+
+
+    printf("done\n");
 }
